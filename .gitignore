@@ -1,0 +1,4 @@
+fine_tuned_model.h5
+__pycache__/
+*.log
+venv/
